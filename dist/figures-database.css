@@ -1,0 +1,32 @@
+.db-figure .sfig-drawing { justify-items: stretch; }
+.db-figure .db-drawing { margin: auto; display: block; width: 100%; max-width: 30rem; height: auto; }
+.db-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; }
+.db-panel { min-width: 0; display: grid; align-content: start; gap: .5rem; }
+.db-panel > strong { font-size: .94rem; font-weight: 650; }
+.db-figure .db-panel .db-drawing { max-width: 25rem; }
+.db-figure svg text { font: 600 14px var(--sans, system-ui); fill: var(--fig-ink); text-anchor: middle; }
+.db-figure svg .db-small { font-size: 12.5px; font-weight: 560; }
+.db-figure svg .db-mono { font: 650 14px var(--mono, monospace); }
+.db-figure svg .db-label { font-weight: 680; }
+.db-figure svg .db-start { text-anchor: start; }
+.db-figure svg .db-end { text-anchor: end; }
+.db-figure .db-halo { paint-order: stroke; stroke: #f6f8f1; stroke-width: 4; stroke-linejoin: round; }
+.db-figure .db-wire,.db-figure .db-guide,.db-figure .db-line,.db-figure .db-warn-line,.db-figure .db-stop,.db-figure .db-barrier { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.db-figure .db-wire { stroke: #769080; stroke-width: 1.4; }
+.db-figure .db-guide { stroke: #91a398; stroke-width: 1.15; stroke-dasharray: 3 4; }
+.db-figure .db-line { stroke: #2b6147; stroke-width: 2.25; }
+.db-figure .db-warn-line,.db-figure .db-stop { stroke: #884328; stroke-width: 2.3; }
+.db-figure .db-barrier { stroke: #884328; stroke-width: 2; stroke-dasharray: 4 3; }
+.db-figure .db-plain { fill: #fafbf5; stroke: #718979; }
+.db-figure .db-filled { fill: #d4e4d2; stroke: #537b60; }
+.db-figure .db-hit { fill: #c4ddc4; stroke: #315c42; stroke-width: 2; }
+.db-figure .db-cost { fill: #f2dcca; stroke: #976144; }
+.db-figure .db-empty { fill: transparent; stroke: #a3b0a4; stroke-dasharray: 3 2; }
+.db-figure svg .db-dot { fill: #295940; stroke: #295940; }
+.db-figure svg .db-warn-dot { fill: #875136; }
+.db-figure svg .db-black { fill: #173528; stroke: #173528; }
+@container studyfigure (max-width: 30rem) {
+  .db-pair { grid-template-columns: minmax(0,1fr); gap: 1rem; }
+  .db-pair > .db-panel + .db-panel { padding-top: .72rem; border-top: 1px solid #d6e0d6; }
+  .db-figure .sfig-drawing { padding-inline: .55rem; }
+}

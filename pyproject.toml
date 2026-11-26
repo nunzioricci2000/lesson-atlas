@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lesson-atlas"
+version = "1.0.0"
+description = "A bilingual, offline-first Data Science and Database Technology course"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+lesson-atlas = "lesson_atlas.serve:cli"
+
+[tool.hatch.build]
+directory = "release-build"
+include = ["/serve.py", "/VOICE.md", "/ILLUSTRATIONS.md"]
+# dist/ is the web app source tree. Only ship assets consumed by the browser.
+artifacts = [
+  "/dist/*.html",
+  "/dist/*.js",
+  "/dist/*.css",
+  "/dist/*.json",
+  "/dist/*.svg",
+  "/dist/*.webp",
+  "/dist/*.png",
+  "/dist/*.webmanifest",
+  "/dist/audio/*.mp3",
+  "/dist/audio-en/*.mp3",
+]
+
+[tool.hatch.build.targets.sdist]
+include = ["/serve.py", "/generate_audio.py", "/VOICE.md", "/ILLUSTRATIONS.md", "/README.md", "/Avvia Atlante.sh"]
+
+[tool.hatch.build.targets.wheel.sources]
+"" = "lesson_atlas"

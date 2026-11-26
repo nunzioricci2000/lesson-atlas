@@ -1,0 +1,17 @@
+# Local hosting configuration and credentials
+.openai/
+.env
+.env.*
+# Python environments, caches and packaging output
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+release-build/
+# Course source PDFs and voice models live outside the distribution
+*.pdf
+*.onnx
+*.onnx.json
+.DS_Store
+Thumbs.db

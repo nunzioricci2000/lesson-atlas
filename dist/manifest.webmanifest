@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Atlante · Data Science",
+  "short_name": "Atlante",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fafbf6",
+  "theme_color": "#172f2b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,13 @@
+.atlas-language { color:var(--ink); background:var(--white); font:500 .875rem/1.25 var(--sans); border:1px solid var(--line); border-radius:.4rem; padding:.42rem .32rem; max-width:6.8rem; }
+#top .atlas-language { flex:none }
+#shell:not(.study-mode) #top > .tag { margin-left:auto; margin-right:.65rem }
+@media (max-width:650px) {
+  #shell.study-mode #top { gap:.25rem; flex-wrap:wrap; }
+  #shell.study-mode #top nav { margin-left:auto; }
+  .study-mode #top .atlas-language { font-size:.81rem; max-width:5.2rem; min-height:40px; }
+}
+@media (max-width:420px) {
+  .study-mode #top .study-link svg { display:none; }
+  .study-mode #top .study-link { padding:.42rem .36rem; }
+}
+

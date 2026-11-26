@@ -1,0 +1,27 @@
+.inline-term{appearance:none;display:inline;vertical-align:baseline;font:inherit;color:#285844;background:transparent;border:0;border-radius:0;padding:0;cursor:pointer;white-space:normal;text-align:inherit;text-decoration:underline dotted #799782;text-underline-offset:.18em}
+.inline-term.reading-keyword{font-weight:700;color:var(--ink);text-decoration-color:#53785e}
+.inline-term:hover,.inline-term:focus-visible{text-decoration-style:solid;text-decoration-color:currentColor}
+.inline-term:focus-visible{outline:2px solid #326349;outline-offset:2px}
+dialog.term-definition{position:fixed;inset:auto;margin:0;width:min(24rem,calc(100vw - 1.5rem));max-height:80dvh;overflow:auto;border:1px solid #bacbbf;border-radius:.7rem;box-shadow:0 .35rem 1.6rem #17392726;background:#fffef9;color:var(--ink);padding:1.1rem 1.3rem}
+.term-definition::backdrop{background:rgba(20,45,31,.04)}
+.term-definition header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.term-definition h2{font:400 1.55rem/1.22 var(--serif);margin:.15rem 0}
+.term-dismiss{font:1.4rem/1 var(--sans);color:var(--quiet);padding:.3rem .5rem}
+.term-definition p{margin:.6rem 0 .85rem;font:1rem/1.55 var(--sans)}
+.term-more,.concept-page a{color:#285844;text-underline-offset:.2em}
+.concept-page{background:#fcfcf8;min-height:100vh}
+.concept-top{max-width:72rem;margin:auto;padding:1rem clamp(1rem,4vw,3rem);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.concept-top a,.concept-top nav{display:inline-flex;align-items:center;gap:.65rem}
+.concept-top img{width:1.75rem;height:1.75rem}
+.concept-top nav a[aria-current]{font-weight:700;text-decoration-thickness:2px}
+#dictionary{max-width:44rem;margin:auto;padding:clamp(2rem,6vw,4.5rem) 1.2rem 5rem}
+#dictionary h1{font:400 clamp(2.4rem,5vw,3.5rem)/1.08 var(--serif);letter-spacing:-.035em;margin:.75rem 0 1.1rem}
+#dictionary h2{font:400 1.6rem/1.15 var(--serif);margin:1.65rem 0 .6rem}
+#dictionary p{line-height:1.65}
+#dictionary .concept-lead{font:400 1.35rem/1.5 var(--serif);color:#345044}
+#dictionary .search{display:block;width:100%;margin:.4rem 0}
+.concept-index-link,.dictionary-count{font-size:.9rem;color:var(--quiet)}
+.concept-references{margin-top:2rem;border-top:1px solid var(--line)}
+.dictionary-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:0 1.5rem;list-style:none;padding:0}
+.dictionary-list li{border-bottom:1px solid var(--line);padding:.55rem 0}
+@media(max-width:600px){dialog.term-definition{inset:auto .6rem .75rem;margin:auto;width:calc(100vw - 1.2rem)}.term-definition::backdrop{background:#16322529}.term-dismiss{min-width:44px;min-height:44px}}
